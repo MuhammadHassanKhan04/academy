@@ -42,7 +42,7 @@ export default function RootLayout({
       lang="en"
       className={`${inter.variable} ${outfit.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col relative bg-slate-50 transition-colors duration-300">
+      <body className="min-h-full flex flex-col relative bg-slate-900 text-white transition-colors duration-300">
         
         {/* Core background enhancements */}
         <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden">
